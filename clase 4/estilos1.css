@@ -1,0 +1,18 @@
+.contenedor{
+    color: blueviolet;
+    display: flex; /*poner en fila el resto*/
+    background-color:blanchedalmond;
+    justify-content:space-between; /* espacio entrelos contenidos*/
+    align-items: center; /* funciona mejor cuandoel display ta en columna*/
+    height: 200px;
+    gap: 20px; /*distribuye los espacioncuandosyanc entrados*/
+    flex-wrap: wrap;/*igual que el anterior*/
+}
+
+.caja{
+    background-color: azure;
+    padding: 20px;
+    border: 1px solid beige;
+    width: 300px;
+    width: 200px;
+}

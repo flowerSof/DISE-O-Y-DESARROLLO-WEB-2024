@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Operaciones Matematicas</h1>
+    <h3>numero 1: 10</h3>
+    <h3>numero 2: 5</h3>
+
+    <p id="suma"></p>
+    <p id="resta"></p>
+    <p id="multiplicacion"></p>
+    <p id="divicion"></p>
+
+    <button onclick="operacionesMatematicas()">Calcular</button>
+
+    <script>
+        let num1 = 10;
+        let num2 = 5;
+
+        let suma=num1+num2;
+        let resta=num1-num2;
+        let multiplicacion=num1*num2;
+        let divicion=num1/num2;
+
+        function operacionesMatematicas(){
+            document.getElementById('suma').textContent="Suma: "+suma;
+            document.getElementById('resta').textContent="resta: "+resta;
+            document.getElementById('multiplicacion').textContent="multiplicacion: "+multiplicacion;
+            document.getElementById('divicion').textContent="divicion: "+divicion;
+        }
+        
+    </script>
+</body>
+</html>

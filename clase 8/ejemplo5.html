@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        #resultado{
+            color: blueviolet;
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <h1>sumar 2 umeros</h1>
+    <p>el resultado de la suma es: <strong id="resultado">0</strong></p>
+    <button id="suma">sumar 10+5</button>
+    <script>
+        let n1 = 10;
+        let n2 =5;
+        document.getElementById('suma').addEventListener("click",function(){
+            let suma = n1+n2;
+            document.getElementById('resultado').textContent=suma;
+        })
+    </script>
+</body>
+</html>

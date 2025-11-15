@@ -1,0 +1,144 @@
+nav{
+    background-color: #333;
+    padding: 10px;
+}
+
+nav ul{
+    list-style: none;/*quitarpuntos*/
+    margin: 0;/*quietar margen*/
+    padding: 0;
+    display: block;/*se muestra como un bloque*/
+    text-align: center;/*los textos se centran*/
+
+}
+
+
+nav ul li{
+    display: inline;
+    margin: 0 15px;
+
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.3s; /*hace referencia al fondo*/
+}
+
+nav ul li a:hover{
+    background-color: #555;
+    border-radius: 5px;
+}
+
+.hero{
+    background-image: url('imagen1.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 650px;
+    position: relative;
+    color: white;
+    text-align: center;
+}   
+
+.hero-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: rgb(0, 0, 0,0.5);
+    padding: 60px 70px;
+    border-radius: 10px;
+
+}
+
+.hero h1{
+    font-size: 50px;
+    margin: 0 0 20px 0;
+}
+
+.hero p{
+    font-size: 24px;
+    margin: 0 0 20px 0;
+}
+
+.btn{
+    background-color: #ff5722;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.btn:hover{
+    background-color: #f77249;
+}
+
+
+
+footer{
+    background-color: bisque;
+    color: black;
+    padding: 40px 0px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+.footer-container{
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 60px;
+    text-align: left;
+}
+
+
+.footer-section{
+    flex: 1;
+    padding: 10px;
+}
+
+.footer-section h4{
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+
+
+.footer-section p{
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.footer-section ul{
+    list-style: none;
+
+}
+
+.footer-section ul li{
+    margin: 5px 0px;
+    
+}
+.footer-section ul li a{
+    color: #f77249;    
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover{
+    color: #775f57;    
+}
+
+.footer-bajo{
+    background-color: #775f57;
+    padding: 10px 0;
+    font-size: 14px;
+    color: #faf3f1;
+}

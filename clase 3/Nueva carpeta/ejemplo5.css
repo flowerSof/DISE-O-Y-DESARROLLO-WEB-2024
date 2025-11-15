@@ -1,0 +1,14 @@
+*{
+    color: blue;
+}
+/*universal*/
+
+.fondo{
+    background-color: beige;
+}
+
+
+#a{
+    color: cornflowerblue;
+    background-color: darkslategray;
+}

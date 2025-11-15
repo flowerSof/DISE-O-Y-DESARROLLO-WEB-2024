@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <style>
+        .padre{
+            background-color: lightblue;
+            padding: 20px;
+            /*margin: 50px;*/
+            border: 2px solid blue;
+        }
+        .padre .hijo{
+            background-color:beige;
+            padding: 15px;
+            border: 2px solid green;
+        }
+        .padre .hijo .nieto{
+            background-color:azure;
+            padding: 10px;
+            border: 2px solid red;
+        }
+        .hijo p{
+            color: darkred;
+        }
+    </style>
+    <title>title</title>
+</head>
+
+<body>
+    <div class="padre">
+        <p>este es un elemento <strong>padre</strong></p>
+        <div class="hijo">
+            <p>este es un elemento <strong>Hijo</strong></p>
+            <div class="nieto">
+                <p>este es un elemento <strong>Nieto</strong></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

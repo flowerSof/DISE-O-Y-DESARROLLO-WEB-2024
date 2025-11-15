@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>ProyectSem2</title>
+    <style>
+        h1{
+            color: brown;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        p{
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 20px;
+            color: black;
+        }
+    </style>    
+</head>
+<body>
+    <h1>Bienbenido a mi pagina web</h1> <!estilo en linea>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente reprehenderit quasi saepe perspiciatis fugiat, dicta nihil debitis voluptatum asperiores velit. </p>
+</body>
+</html>

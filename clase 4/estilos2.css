@@ -1,0 +1,24 @@
+img{
+    width: 200px;
+}
+
+.contenedor_img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px ;
+    background-color: aquamarine;
+    flex-wrap: wrap;
+
+    border-radius: 8px;
+    border: 2px solid antiquewhite;
+    gap: 20px;
+}
+
+.contenedor_img img{
+    
+
+    border-radius: 8px;
+    border: 2px solid antiquewhite;
+    gap: 20px;
+}
